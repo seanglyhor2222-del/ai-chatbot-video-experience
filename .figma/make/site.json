@@ -1,0 +1,10 @@
+{
+  "description": "An interactive AI chatbot interface that welcomes users with video, supports typed or voice input, and provides a polished goodbye experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
